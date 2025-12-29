@@ -3,6 +3,18 @@
 Foundational codebase for the WWW'26 workshop short paper project.
 This Step 1 implementation includes dataset preparation, candidate generation (LightFM), and a baseline MMR reranker.
 
+## Key Results (WWW'26 Workshop V2)
+
+**Final Compliance: 98.6%** (vs 0.0% Baseline)
+
+PCN-Rec achieves near-perfect constraint satisfaction for feasible users with minimal utility loss.
+
+![Feasibility Curve](outputs/final_ml100k_w80_v2/paper_figures/fig1_feasibility_curve.png)
+
+- **Win Condition**: 98.6% Pass Rate among feasible users (W=80).
+- **Utility Cost**: Only -0.022 NDCG drop compared to unconstrained Single LLM.
+- **Feasibility**: 58.4% of users have a valid solution at window size 80.
+
 ## Setup
 
 1. **Install Dependencies**
